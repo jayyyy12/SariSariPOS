@@ -12,7 +12,7 @@ Review, test on a device/emulator, then merge.
 ## Roadmap
 1. Setup, Room, inventory CRUD  <- PR #1
 2. POS screen and sales saving  <- PR #2
-3. Dashboard and reports
+3. Dashboard and reports  <- PR #3
 4. Barcode scanning
 5. Receipt scanner (AI via backend proxy, never an API key in the app)
 6. Utang ledger, tingi selling

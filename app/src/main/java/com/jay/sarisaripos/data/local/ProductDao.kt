@@ -12,6 +12,9 @@ interface ProductDao {
     @Query("SELECT * FROM products WHERE name LIKE '%' || :query || '%' OR barcode = :query ORDER BY name COLLATE NOCASE")
     fun observe(query: String): Flow<List<Product>>
 
+    @Query("SELECT * FROM products WHERE stockQty <= lowStockThreshold ORDER BY stockQty, name COLLATE NOCASE")
+    fun observeLowStock(): Flow<List<Product>>
+
     @Query("SELECT * FROM products WHERE id = :id")
     suspend fun get(id: Long): Product?
 

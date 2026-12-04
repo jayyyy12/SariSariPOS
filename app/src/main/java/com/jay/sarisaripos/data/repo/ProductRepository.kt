@@ -9,6 +9,7 @@ import javax.inject.Singleton
 @Singleton
 class ProductRepository @Inject constructor(private val dao: ProductDao) {
     fun observe(query: String): Flow<List<Product>> = dao.observe(query.trim())
+    fun observeLowStock(): Flow<List<Product>> = dao.observeLowStock()
     suspend fun get(id: Long): Product? = dao.get(id)
     suspend fun add(product: Product): Long = dao.insert(product)
     suspend fun update(product: Product) = dao.update(product)
