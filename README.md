@@ -11,7 +11,7 @@ Review, test on a device/emulator, then merge.
 
 ## Roadmap
 1. Setup, Room, inventory CRUD  <- PR #1
-2. POS screen and sales saving
+2. POS screen and sales saving  <- PR #2
 3. Dashboard and reports
 4. Barcode scanning
 5. Receipt scanner (AI via backend proxy, never an API key in the app)
